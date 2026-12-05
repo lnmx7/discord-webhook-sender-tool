@@ -1,0 +1,14 @@
+{
+  "name": "lnmx-webhook-sender",
+  "version": "1.0.1",
+  "description": "Send text, embeds and JSON payloads to Discord webhooks, edit and delete messages",
+  "main": "index.js",
+  "private": true,
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
