@@ -2,7 +2,7 @@
 
 > A tool that sends text messages, embeds and JSON files to Discord webhooks, edits or deletes the messages you sent, saves several webhooks and handles rate limits automatically.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/discord-webhook-sender-tool) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/Webhook_Sender.zip)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/discord-webhook-sender-tool) · [⬇️ Download / تحميل](https://lnmxapp.com/files/Webhook_Sender.zip)
 
 **Version:** 1.0.1  
 **Language:** JavaScript  
@@ -36,6 +36,6 @@ node index.js
 أداة ترسل رسائل نصية وEmbeds وملفات JSON إلى ويب هوك ديسكورد، وتعدّل أو تحذف الرسائل اللي أرسلتها، وتحفظ عدة ويب هوكات وتتعامل مع الـ rate limit تلقائياً.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/discord-webhook-sender-tool/releases)
